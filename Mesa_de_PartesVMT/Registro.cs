@@ -30,6 +30,23 @@ namespace Mesa_de_PartesVMT;
             Console.Write("Seleccione 1  o 2 "); 
             tipos = Console.ReadLine()??"";
         }
+
+        Console.Write("¿Desea modificar expediente? (1: Si / 2: No): ");
+            string resp = Console.ReadLine() ?? "";
+
+           if (resp == "1")
+            {
+                modificacion.OrdenarExpedientes(codigos, documentos, tiposDocumentos, nombres, direcciones, razones, contador);
+            }
+            else if (resp == "2")
+            {
+                Console.WriteLine("No se realizará ninguna modificación.");
+            }
+            else
+            {
+                Console.WriteLine("Opción inválida. No se realizará ninguna modificación.");
+            }
+
         string tiposDocumento = tipos== "1" ? "DNI" : "Carnet de extrangeria";
         Console.Write("Ingrese el numwero de documento: "); 
         string documento= Console.ReadLine()??"";

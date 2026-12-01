@@ -23,6 +23,22 @@ namespace Mesa_de_PartesVMT
             string codigoBuscar = Console.ReadLine();
 
             int posicion = -1;
+      
+            for (int i = 0; i < contador; i++)
+            {
+                if (codigos[i] == codigoBuscar)
+                {
+                    posicion = i;
+                    break;
+                }
+            }
+
+            if (posicion == -1)
+            {
+                Console.WriteLine("No se encontró el expediente.");
+                return;
+            }
+
         }
     }
 }

@@ -57,6 +57,20 @@ namespace Mesa_de_PartesVMT;
             System.Console.Write("Ingrese nuevamente el tipo de documento: ");
             documento = Console.ReadLine()??""; 
         }
+
+
+      
+      Console.Write("¿Desea modificar expediente? (1: Si / 2: No): ");
+string resp = Console.ReadLine() ?? "";
+
+if (resp == "1")
+{
+    modificacion.OrdenarExpedientes(codigos, documentos, tiposDocumentos, nombres, direcciones, razones, contador);
+    return; 
+}          
+
+      
+
         System.Console.Write("Ingrese nombres completos del solicitante:");
          string nombre= Console.ReadLine()?? ""; 
         while(!Validar_Expediente.ValidarTexto(nombre))
